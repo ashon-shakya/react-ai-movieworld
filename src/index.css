@@ -1,0 +1,12 @@
+/* Minimal custom styles */
+.card-img-top {
+  object-fit: cover;
+}
+
+.selected-movie {
+  border: 4px solid #fdbb2d;
+  /* Gold border for selection */
+  box-shadow: 0 0 15px rgba(253, 187, 45, 0.7);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
